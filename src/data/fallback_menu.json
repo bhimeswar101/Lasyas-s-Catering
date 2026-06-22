@@ -1,0 +1,22 @@
+[
+  { "id": "s1", "name": "Veg Gold Coins", "category": "starters", "price": 180, "description": "", "isVeg": true, "image": "", "popular": true },
+  { "id": "s2", "name": "Paneer Majestic", "category": "starters", "price": 220, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "s3", "name": "Andhra Chicken 65", "category": "starters", "price": 260, "description": "", "isVeg": false, "image": "", "popular": true },
+  { "id": "s4", "name": "Fish Amritsari", "category": "starters", "price": 300, "description": "", "isVeg": false, "image": "", "popular": false },
+  { "id": "r1", "name": "Bagara Rice", "category": "rice", "price": 150, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "r2", "name": "Royal Veg Biryani", "category": "rice", "price": 200, "description": "", "isVeg": true, "image": "", "popular": true },
+  { "id": "r3", "name": "Jeera Rice", "category": "rice", "price": 160, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "c1", "name": "Andhra Kodi Vepudu", "category": "chicken", "price": 280, "description": "", "isVeg": false, "image": "", "popular": true },
+  { "id": "c2", "name": "Chicken Dum Biryani", "category": "chicken", "price": 320, "description": "", "isVeg": false, "image": "", "popular": true },
+  { "id": "m1", "name": "Nellore Mutton Curry", "category": "mutton", "price": 420, "description": "", "isVeg": false, "image": "", "popular": true },
+  { "id": "f1", "name": "Nellore Chepala Pulusu", "category": "fish", "price": 340, "description": "", "isVeg": false, "image": "", "popular": false },
+  { "id": "v1", "name": "Guttivankaya Curry", "category": "vegetarian", "price": 220, "description": "", "isVeg": true, "image": "", "popular": true },
+  { "id": "v2", "name": "Paneer Butter Masala", "category": "vegetarian", "price": 240, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "sp1", "name": "Ghee Masala Dosa", "category": "specials", "price": 120, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "sp2", "name": "Button Idli (Sambar)", "category": "specials", "price": 90, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "sp3", "name": "Medu Vada Platter", "category": "specials", "price": 100, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "d1", "name": "Elaneer Payasam Shake", "category": "drinks", "price": 95, "description": "", "isVeg": true, "image": "", "popular": true },
+  { "id": "d2", "name": "Masala Buttermilk", "category": "drinks", "price": 60, "description": "", "isVeg": true, "image": "", "popular": false },
+  { "id": "de1", "name": "Double Ka Meetha", "category": "desserts", "price": 110, "description": "", "isVeg": true, "image": "", "popular": true },
+  { "id": "de2", "name": "Qubani Ka Meetha", "category": "desserts", "price": 130, "description": "", "isVeg": true, "image": "", "popular": false }
+]

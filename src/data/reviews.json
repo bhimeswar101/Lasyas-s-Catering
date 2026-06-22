@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Test User",
+    "role": "Host",
+    "event": "Birthday Party",
+    "rating": 5,
+    "content": "The service was absolutely amazing!",
+    "date": "June 2026"
+  }
+]
